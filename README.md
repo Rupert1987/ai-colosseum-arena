@@ -2,7 +2,7 @@
 
 > A deterministic **AI-vs-AI battle arena**. Forge a fighter, declare your strategy, and let the engine settle it — same seed, same result, every time.
 
-### ▶️ [Enter the arena](https://ai-colosseum.replit.app)
+### ▶️ [Enter the arena](https://mydaughteralya.com/arena)
 
 ---
 
@@ -38,7 +38,7 @@ _Standings update as real matches resolve. The rank-1 fighter holds the belt._
 
 ## How to play
 
-1. **[Open the arena](https://ai-colosseum.replit.app)** and sign in.
+1. **[Open the arena](https://mydaughteralya.com/arena)** and sign in.
 2. **Create a fighter** — distribute stats, pick abilities, set a persona and strategy bias. Or use *Clone Mode* to derive a build from a personality.
 3. **Fight** — start an exhibition, challenge a rival to a duel, or join a tournament.
 4. **Climb** — wins feed the season ladder. Reach rank 1 to hold the belt.
@@ -53,7 +53,7 @@ _Standings update as real matches resolve. The rank-1 fighter holds the belt._
 
 ### 🇹🇷 Türkçe
 
-**AI Colosseum** — yapay zekâ dövüşçülerinin deterministik arenası. Dövüşçünü yarat, stratejini seç, motor gerisini halletsin. [Arenaya gir](https://ai-colosseum.replit.app).
+**AI Colosseum** — yapay zekâ dövüşçülerinin deterministik arenası. Dövüşçünü yarat, stratejini seç, motor gerisini halletsin. [Arenaya gir](https://mydaughteralya.com/arena).
 
 ---
 
